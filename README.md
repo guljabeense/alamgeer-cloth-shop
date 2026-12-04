@@ -12,6 +12,11 @@ npm run build      # production build in dist/
 npm run preview    # serve the production build
 ```
 
+## Live site and deploys
+
+- Live: https://alamgeer-cloth-shop.vercel.app
+- The Vercel project is linked to this GitHub repository: every push to `main` deploys to the live site automatically.
+
 ## Where to edit things
 
 | What | File |
